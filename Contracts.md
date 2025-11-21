@@ -130,6 +130,13 @@ constructor(
 - Cross-chain synchronization via LayerZero
 - Authorized updater system (only bonding curves can update)
 - Fallback to local pricing if cross-chain fails
+- **NEW**: Enhanced authorization system
+- **NEW**: Owner can authorize updaters automatically
+
+**Deployed Addresses** (Testnet):
+- Sepolia: `0x130195A8D09dfd99c36D5903B94088EDBD66533e`
+- BSC Testnet: `0xe84Ae64735261F441e0bcB12bCf60630c5239ef4`
+- Base Sepolia: `0x1eC9ee96EbD41111ad7b99f29D9a61e46b721C65`
 
 **Data Structure**:
 ```solidity

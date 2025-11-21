@@ -84,8 +84,16 @@ The heart of our cross-chain synchronization. This contract:
 - Receives updates from all chains
 - Provides unified supply data to all BondingCurves
 - Uses LayerZero for cross-chain messaging
+- **NEW**: Auto-configuration system ensures curves are properly set up
+- **NEW**: Enhanced authorization system allows tracker owner to authorize curves
 
 **Why This Matters**: Traditional bonding curves use local supply, meaning prices diverge across chains. Our global supply approach keeps prices synchronized within 0.5% variance.
+
+**Recent Updates** (January 2025):
+- Automatic bonding curve configuration
+- Tracker owner can authorize curves automatically
+- Better error handling and diagnostics
+- Improved price calculation accuracy
 
 #### CrossChainLiquidityBridge
 Manages liquidity across chains. When a chain runs low on reserves:
@@ -104,6 +112,9 @@ Continuously monitors prices across all chains and:
 - Triggers synchronization when variance > 0.5%
 - Logs all sync events to Hedera HCS
 - Provides real-time price data to the frontend
+- **NEW**: Auto-configures bonding curves before syncing
+- **NEW**: Enhanced diagnostics and error reporting
+- **NEW**: Automatic authorization when wallet is tracker owner
 
 #### Liquidity Bridge Monitor
 Runs every 30 seconds to:
